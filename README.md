@@ -1,5 +1,5 @@
 # 💫 About Me:
-Passionate and results-driven Full Stack Web Developer with over 1 year plus of professional experience.<br>Proficient in front-end and back-end technologies including HTML, CSS, JavaScript, React.js, PHP,<br>Laravel. Strong background in developing responsive, user-centric websites and scalable web applications.<br>Adept at collaborating with cross-functional teams, transforming ideas into functional products,<br>delivering clean, maintainable code. Experienced in building eCommerce platforms, admin dashboards,<br>modern Ul components. Eager to contribute to innovative web solutions and grow within a dynamic<br>development team.<br>and<br>
+Passionate and results-driven Full Stack Web Developer with over 1 year plus of professional experience.<br>Proficient in front-end and back-end technologies including HTML, CSS, JavaScript, React.js, PHP,<br>Laravel. Strong background in developing responsive, user-centric websites and scalable web applications.<br>Adept at collaborating with cross-functional teams, transforming ideas into functional products,<br>delivering clean, maintainable code. Experienced in building eCommerce platforms, admin dashboards,<br>modern Ul components. Eager to contribute to innovative web solutions and grow within a dynamic<br>development team
 
 
 ## 🌐 Socials:
