@@ -1,137 +1,517 @@
-<h1 align="center">Hi there, I'm Ahmad Usman 👋</h1>
-<h3 align="center">Full Stack Developer | 2+ Years of Experience | MERN Stack & Laravel</h3>
+<!-- ===================================================== -->
+<!--               AHMAD USMAN GITHUB PROFILE              -->
+<!-- ===================================================== -->
 
-<p align="justify">
-Passionate and results-driven Full Stack Web Developer with over 2 years of professional experience. Proficient in front-end and back-end technologies including HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, PHP and Laravel. Strong background in developing responsive, user-centric websites and scalable web applications — from e-commerce platforms to booking systems and admin dashboards. Eager to contribute to innovative web solutions and grow within a dynamic development team.
-</p>
+<div align="center">
+
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"> Hi, I'm Ahmad Usman
+
+### 💻 Full Stack Web Developer • MERN Stack • Laravel • React • Node.js
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=100&lines=Full+Stack+Web+Developer;Laravel+%7C+MERN+Stack+Developer;Building+Modern+Web+Applications;React+%7C+Node.js+%7C+MongoDB+%7C+PHP;Always+Learning+New+Technologies+🚀" />
+
+<img src="https://komarev.com/ghpvc/?username=mr-ahmadusman&label=Profile+Views&color=0e75b6&style=for-the-badge" />
+
+</div>
+
+---
+
+# 🚀 About Me
+
+<img align="right" width="370" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
+
+### 👋 Hello!
+
+I'm **Ahmad Usman**, a passionate **Full Stack Web Developer** from **Pakistan 🇵🇰** with **2+ years of professional experience** building modern, scalable and responsive web applications.
+
+I enjoy transforming ideas into real-world digital products using modern technologies like **Laravel**, **React**, **Node.js**, **Express**, and **MongoDB**.
+
+I love writing clean code, solving complex problems, designing beautiful user interfaces and continuously learning new technologies.
+
+---
+
+## 💼 What I Do
+
+✨ Full Stack Web Development
+
+⚡ MERN Stack Development
+
+🔥 Laravel Development
+
+🛒 eCommerce Applications
+
+📊 Admin Dashboards
+
+🔐 Authentication Systems
+
+🌐 REST APIs
+
+📱 Responsive UI Development
+
+🎨 Modern Frontend Animation
+
+☁ Cloud Deployment
+
+---
+
+## 🌱 Currently Learning
+
+- Next.js
+- TypeScript
+- GSAP
+- Three.js
+- React Three Fiber
+- Framer Motion
+- Lenis Smooth Scroll
+- AI Integration
+- System Design
+
+---
+
+# 💡 Quick Facts
+
+```javascript
+const ahmad = {
+    name: "Ahmad Usman",
+
+    role: "Full Stack Developer",
+
+    experience: "2+ Years",
+
+    location: "Lahore, Pakistan",
+
+    education: "BS Computer Science",
+
+    code: [
+        "JavaScript",
+        "TypeScript",
+        "PHP",
+        "HTML",
+        "CSS"
+    ],
+
+    frontend: [
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Bootstrap",
+        "GSAP",
+        "Framer Motion"
+    ],
+
+    backend: [
+        "Laravel",
+        "Node.js",
+        "Express.js",
+        "REST API"
+    ],
+
+    database: [
+        "MongoDB",
+        "MySQL",
+        "Supabase"
+    ],
+
+    tools: [
+        "Git",
+        "GitHub",
+        "Postman",
+        "VS Code",
+        "Figma",
+        "Vercel"
+    ],
+
+    currentlyLearning: [
+        "Next.js",
+        "AI",
+        "Three.js",
+        "Cloud"
+    ],
+
+    funFact: "Eat 🍕 Sleep 😴 Code 💻 Repeat 🔁"
+}
+```
+
+---
+
+# 🌐 Connect With Me
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mr-ahmadusman&label=Profile%20Views&color=blueviolet&style=flat" alt="profile views" />
+
+<a href="mailto:mr.ahmadusman2004@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ahmad-usman-777b45368/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/mr-ahmadusman">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.facebook.com/ahmad.usman.885074">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/mr.ahmad.usman/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://x.com/Mr_ahmadusman">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x"/>
+</a>
+
+<a href="https://www.tiktok.com/@Mr.Ahmadusman">
+<img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok"/>
+</a>
+
 </p>
 
 ---
 
-### 🌐 Socials
+<div align="center">
 
-<p align="left">
-<a href="https://facebook.com/ahmad.usman.885074" target="_blank">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook" />
-</a>
-<a href="https://www.instagram.com/mr.ahmad.usman/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://www.linkedin.com/in/ahmad-usman-777b45368/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://tiktok.com/@Mr.Ahmadusman" target="_blank">
-  <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=TikTok&logoColor=white" alt="TikTok" />
-</a>
-<a href="https://x.com/Mr_ahmadusman" target="_blank">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=X&logoColor=white" alt="X" />
-</a>
-<a href="mailto:mr.ahmadusman2004@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+## ⚡ Turning Ideas into Scalable Web Applications
+
+*"First, solve the problem. Then, write the code."* 💙
+
+</div>
+
+---
+# 💻 Tech Stack
+
+<div align="center">
+
+## 🎨 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite&theme=dark" />
 </p>
 
 ---
 
-### 🛠️ Featured Projects
+## ⚙️ Backend Development
 
-**🛍️ ESKA Fashion Store** — Full-stack e-commerce platform with storefront + admin panel  
-`React.js` `Node.js` `Express.js` `MongoDB` `JWT` `Multer`
-- JWT-based authentication, product catalog with category filtering
-- Shopping cart, checkout, order history & admin management tools
-
-**✈️ Travel Booking Platform** — Full-stack travel booking application  
-`React.js` `Vite` `TanStack Router` `Tailwind CSS` `Node.js` `Express.js` `MongoDB`
-- Browse packages, view trip details, book with multiple pricing tiers (Standard, Deluxe, Luxury)
-- Backend APIs for auth, package management & booking processing
-
-**📈 FxGlide.com** — Forex trading & market analysis platform  
-`HTML` `CSS` `JavaScript` `PHP/Laravel`
-- Real-time market data integration, responsive currency pair tracking
-
-**📝 Juan My Records** — Dynamic content management & blogging system  
-`Laravel` `PHP` `MySQL`
-- Dynamic content rendering, structured database-driven record management
-
----
-
-### 💻 Tech Stack
-
-**Languages**
-
-![HTML5](https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/php-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![C++](https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/react-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind](https://img.shields.io/badge/tailwindcss-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![GSAP](https://img.shields.io/badge/greensock-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
-![Three.js](https://img.shields.io/badge/three.js-black?style=for-the-badge&logo=three.js&logoColor=white)
-![Framer](https://img.shields.io/badge/framer-black?style=for-the-badge&logo=framer&logoColor=blue)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
-![Laravel](https://img.shields.io/badge/laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-
-**Database**
-
-![MongoDB](https://img.shields.io/badge/mongodb-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-**Auth & Security**
-
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON-web-tokens&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-121011?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-### 🌱 Currently Learning
-
-`GSAP` `Three.js / React Three Fiber` `Framer Motion` `Lenis` `OGL`
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mr-ahmadusman&show_icons=true&theme=dark&hide_border=false&count_private=true&cache_seconds=1800" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-ahmadusman&layout=compact&theme=dark&hide_border=false&cache_seconds=1800" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mr-ahmadusman&theme=dark&hide_border=false" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mr-ahmadusman&theme=react-dark&hide_border=false" />
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,fastapi&theme=dark" />
 </p>
 
 ---
 
-<p align="center"><i>⭐ From e-commerce platforms to booking systems — always shipping something new.</i></p>
+## 🗄️ Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase&theme=dark" />
+</p>
+
+---
+
+## ☁️ Cloud & Deployment
+
+<p>
+<img src="https://skillicons.dev/icons?i=vercel,cloudflare&theme=dark" />
+</p>
+
+---
+
+## 🛠️ Tools & Software
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,photoshop,illustrator&theme=dark" />
+</p>
+
+---
+
+## 🚀 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,php,cpp,java&theme=dark" />
+</p>
+
+</div>
+
+---
+
+# 🚀 Core Expertise
+
+<div align="center">
+
+| 💻 Frontend | ⚙ Backend | 🗄 Database | ☁ Deployment |
+|------------|-----------|------------|--------------|
+| React.js | Node.js | MongoDB | Vercel |
+| Next.js | Express.js | MySQL | Cloudflare |
+| HTML5 | Laravel | Supabase | GitHub Pages |
+| CSS3 | REST APIs | Mongoose | VPS |
+| Tailwind CSS | Authentication | SQL | Shared Hosting |
+| Bootstrap | JWT | NoSQL | cPanel |
+| GSAP | bcrypt | Relational DB | Apache |
+| Framer Motion | Multer | Database Design | Nginx |
+
+</div>
+
+---
+
+# ⚡ Libraries & Frameworks
+
+<div align="center">
+
+| Frontend | Backend | UI/Animation |
+|-----------|----------|--------------|
+| React Router | Express.js | GSAP |
+| TanStack Router | Laravel | Framer Motion |
+| React Query | FastAPI | Lenis |
+| Vite | Node.js | Three.js |
+| Axios | REST APIs | React Three Fiber |
+
+</div>
+
+---
+
+# 🧠 Development Workflow
+
+```text
+💡 Idea
+   │
+   ▼
+🎨 UI/UX Design
+   │
+   ▼
+⚛ React / Next.js Frontend
+   │
+   ▼
+🔗 REST API Integration
+   │
+   ▼
+⚙ Laravel / Express Backend
+   │
+   ▼
+🗄 MongoDB / MySQL
+   │
+   ▼
+🧪 Testing
+   │
+   ▼
+🚀 Deployment
+```
+
+---
+
+# 📚 Currently Learning
+
+<div align="center">
+
+| 🌱 Learning | 📈 Goal |
+|-------------|----------|
+| Next.js | Production Ready Apps |
+| TypeScript | Better Code Quality |
+| GSAP | Premium Animations |
+| Framer Motion | Interactive UI |
+| Three.js | 3D Websites |
+| React Three Fiber | Immersive Experiences |
+| Lenis | Smooth Scrolling |
+| AI APIs | AI SaaS Applications |
+| Docker | Containerization |
+| AWS Basics | Cloud Deployment |
+| System Design | Scalable Architecture |
+
+</div>
+
+---
+
+# 🎯 What Makes Me Different?
+
+✅ Clean & Maintainable Code
+
+✅ Responsive UI Development
+
+✅ Full Stack Development
+
+✅ REST API Integration
+
+✅ Authentication & Authorization
+
+✅ Modern Admin Dashboards
+
+✅ eCommerce Development
+
+✅ Booking Systems
+
+✅ Performance Optimization
+
+✅ Pixel Perfect Design
+
+✅ Mobile First Development
+
+✅ Team Collaboration
+
+✅ Git Workflow
+
+✅ Continuous Learning
+
+---
+
+# ⚡ Favorite Tech
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Love-React-61DAFB?style=for-the-badge&logo=react"/>
+<img src="https://img.shields.io/badge/Backend-Laravel-FF2D20?style=for-the-badge&logo=laravel"/>
+<img src="https://img.shields.io/badge/MERN-Stack-13AA52?style=for-the-badge&logo=mongodb"/>
+<img src="https://img.shields.io/badge/UI-GSAP-88CE02?style=for-the-badge&logo=greensock"/>
+<img src="https://img.shields.io/badge/Always-Learning-blueviolet?style=for-the-badge"/>
+
+</div>
+
+---
+# 🚀 Featured Projects
+
+<div align="center">
+
+| Project | Description | Tech Stack |
+|---------|-------------|------------|
+| 🛍️ **ESKA Fashion Store** | Full Stack Fashion eCommerce Platform with Admin Dashboard, Authentication, Orders & Product Management | React • Node.js • Express • MongoDB • JWT • Multer |
+| ✈️ **Travel Booking Platform** | Modern Travel Booking System with Packages, Bookings & Admin Panel | React • Vite • Tailwind • Express • MongoDB |
+| 📈 **FxGlide** | Forex Trading & Market Analysis Platform | Laravel • PHP • MySQL |
+| 📝 **Juan My Records** | Dynamic Blogging & CMS Platform | Laravel • PHP • MySQL |
+| 📢 **SMM Owner** | Social Media Marketing Business Website | Laravel • PHP • JavaScript |
+
+</div>
+
+---
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mr-ahmadusman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-ahmadusman&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=mr-ahmadusman&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mr-ahmadusman&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=mr-ahmadusman&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=4"/>
+
+</div>
+
+---
+
+# 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/mr-ahmadusman/mr-ahmadusman/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation"/>
+
+</div>
+
+> ⚠️ This image will appear after enabling the GitHub Action provided in **Part 4**.
+
+---
+
+# 📅 Contribution Calendar
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/409ba5/mr-ahmadusman" alt="Contribution Calendar"/>
+
+</div>
+
+---
+
+# 📌 Developer Quote
+
+<div align="center">
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+</div>
+
+---
+
+# 📊 Coding Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mr-ahmadusman&theme=tokyonight"/>
+
+</div>
+
+---
+
+# 💼 Open To
+
+<div align="center">
+
+💼 Full Stack Developer
+
+⚛ React Developer
+
+🟢 MERN Stack Developer
+
+❤️ Laravel Developer
+
+🌍 Remote Opportunities
+
+🤝 Freelance Projects
+
+🚀 Open Source Collaboration
+
+</div>
+
+---
+
+# ☕ Support My Work
+
+<div align="center">
+
+If you like my projects, consider giving them a ⭐ on GitHub.
+
+It motivates me to build more awesome open-source projects.
+
+</div>
+
+---
+
+# 👀 Visitor Counter
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=mr-ahmadusman&label=Profile+Views&style=for-the-badge&color=blueviolet"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ "Code. Learn. Build. Repeat."
+
+**Thanks for visiting my profile ❤️**
+
+</div>
