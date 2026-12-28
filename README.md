@@ -1,303 +1,186 @@
-<div align="center">
+<!--
+  Ahmad Usman | GitHub Profile README
+  Replace any project links or social URLs if they change.
+--><div align="center"><a href="https://github.com/mr-ahmadusman">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:2563EB,100:06B6D4&height=210&section=header&text=Ahmad%20Usman&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Automation%20%7C%20Modern%20Web&descAlignY=60&descSize=17" width="100%" alt="Ahmad Usman profile banner"/>
+</a><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Full+Stack+Web+Developer;Laravel+%7C+MERN+%7C+React+%7C+Node.js;Building+APIs%2C+AI-Powered+Apps+%26+Automation;From+Ideas+to+Production-Ready+Digital+Products" alt="Typing introduction"/><p>
+  <img src="https://komarev.com/ghpvc/?username=mr-ahmadusman&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/Experience-2%2B%20Years-06B6D4?style=for-the-badge" alt="Experience"/>
+  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-0F172A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+</p><p>
+  <a href="mailto:mr.ahmadusman2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/ahmad-usman-777b45368/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/mr-ahmadusman"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://mr-ahmadusman.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+</p></div>$ whoami
+<img align="right" width="290" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer coding animation"/>I'm Ahmad Usman, a Full Stack Web Developer from Pakistan with 2+ years of experience building responsive websites, web applications, APIs, dashboards, and eCommerce solutions.
 
-<img src="./assets/hero.svg" width="100%" alt="Ahmad Usman - Full Stack Developer"/>
+I work across the stack — from crafting clean, interactive user interfaces to developing backend logic, database-driven systems, authentication, and API integrations. My main development focus is Laravel/PHP and the JavaScript ecosystem (MERN).
 
-<a href="https://github.com/mr-ahmadusman">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Full+Stack+Web+Developer;Laravel+%7C+Laravel+AI+SDK+%7C+REST+APIs;MERN+Stack+Developer;AI+Integration+%26+AI+Automation;Vibe+Coding+with+Antigravity%2C+Claude+%26+Codex" alt="What I do"/>
-</a>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Lahore%2C%20Pakistan-161b22?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Lahore, Pakistan"/>
-  <img src="https://img.shields.io/badge/2%2B%20Years%20Experience-1f6feb?style=for-the-badge" alt="2+ Years Experience"/>
-  <img src="https://img.shields.io/badge/Open%20to%20Work-238636?style=for-the-badge" alt="Open to Work"/>
-  <img src="https://komarev.com/ghpvc/?username=mr-ahmadusman&label=Profile+Views&color=8957e5&style=for-the-badge" alt="Profile views"/>
-</p>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 🚀 About Me
-
-I'm **Ahmad Usman**, a **Full Stack Web Developer** from **Lahore, Pakistan 🇵🇰** with **2+ years of professional experience** building modern, scalable and responsive web applications.
-
-I turn ideas into real products with **Laravel**, **React**, **Node.js**, **Express** and **MongoDB**, and I add **AI integration and automation** so those products do more of the work. Alongside development, I bring skills in **digital marketing**, **video editing** and **AI video creation**, so I can help a product get built *and* get seen.
-
-```javascript
-const ahmad = {
-  name: "Ahmad Usman",
-  role: "Full Stack Developer",
-  experience: "2+ Years",
-  location: "Lahore, Pakistan",
-  education: "BS Computer Science",
-  languages: ["JavaScript", "TypeScript", "PHP", "Dart", "HTML", "CSS"],
-  backend: ["Laravel", "Laravel AI SDK", "Node.js", "Express.js", "REST APIs"],
-  frontend: ["React", "Next.js", "Tailwind CSS", "Bootstrap", "GSAP", "Framer Motion"],
-  mobile: ["Flutter"],
-  database: ["MongoDB", "MySQL", "Supabase"],
-  ai: ["AI Integration", "AI Automation", "Vibe Coding", "AI Video"],
-  growth: ["Meta Ads", "Facebook Ads", "Instagram Ads", "Video Editing"],
-  currentlyLearning: ["Rust", "Three.js", "System Design"],
-  funFact: "Eat 🍕 Sleep 😴 Code 💻 Repeat 🔁",
-};
-```
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 💼 What I Do
-
+I'm also expanding my work into AI-powered application features, automation workflows, cloud deployment, and modern development tools. Alongside software development, I have hands-on exposure to digital marketing and creative content workflows.
+- 🎓 Education: BS Computer Science
+- 📍 Based in: Lahore, Pakistan
+- 💻 Primary focus: Full Stack Web Development
+- 🧠 Interests: AI integration, automation, scalable applications, and developer tooling
+- 🌍 Open to: Remote roles, freelance projects, and collaborations
+<br clear="right"/>⚡ What I Build
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧩 Full Stack Development
-- Laravel and MERN applications
-- eCommerce and booking systems
-- Admin dashboards
-- Authentication and authorization
-- Responsive, mobile-first UI
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI Integration & Automation
-- AI features with the **Laravel AI SDK**
-- AI agents inside web apps
-- Workflow automation
-- LLM API integration
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔌 APIs & Cloud
-- **Laravel REST APIs**
-- Express.js REST APIs
-- JWT authentication
-- Cloud deployment and performance
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 Marketing & Creative
-- Meta, Facebook and Instagram Ads
-- Meta Pixel and Conversions API
-- Video editing
-- AI video generation
-
-</td>
-</tr>
-</table>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 🤖 AI & Vibe Coding
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/Codex-10A37F?style=for-the-badge" alt="Codex"/>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"/>
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
-  <img src="https://img.shields.io/badge/Lovable-FF4D8D?style=for-the-badge" alt="Lovable"/>
-  <img src="https://img.shields.io/badge/Laravel%20AI%20SDK-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel AI SDK"/>
-  <img src="https://img.shields.io/badge/AI%20Automation-8957e5?style=for-the-badge" alt="AI Automation"/>
-  <img src="https://img.shields.io/badge/AI%20Video-db61a2?style=for-the-badge" alt="AI Video"/>
+  <tr>
+    <td width="50%">
+      <h3>🌐 Full Stack Development</h3>
+      <ul>
+        <li>Responsive websites and web applications</li>
+        <li>Laravel and MERN stack solutions</li>
+        <li>REST API development and integration</li>
+        <li>Authentication, authorization, and dashboards</li>
+        <li>eCommerce, CMS, and booking platforms</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <h3>🤖 AI & Automation</h3>
+      <ul>
+        <li>AI API integration in web applications</li>
+        <li>Laravel AI SDK exploration and integration</li>
+        <li>AI-powered features and workflow automation</li>
+        <li>Prompt engineering and vibe coding workflows</li>
+        <li>AI-assisted content and video generation</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>☁️ Cloud & Deployment</h3>
+      <ul>
+        <li>Cloud hosting and application deployment</li>
+        <li>Vercel, VPS, shared hosting, and cPanel</li>
+        <li>Environment configuration and integrations</li>
+        <li>Git-based development and deployment workflows</li>
+      </ul>
+    </td>
+    <td>
+      <h3>📣 Digital & Creative</h3>
+      <ul>
+        <li>Meta Ads: Facebook and Instagram advertising</li>
+        <li>Social media marketing workflows</li>
+        <li>Video editing and AI video creation</li>
+        <li>Creative assets and promotional content</li>
+      </ul>
+    </td>
+  </tr>
+</table>🧰 Tech Stack & Tools
+🎨 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,vite,tailwind,bootstrap&theme=dark" alt="Frontend technologies"/>
+</p>⚙️ Backend Development & APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,fastapi&theme=dark" alt="Backend technologies"/>
 </p>
-
+<p>
+  <img src="https://img.shields.io/badge/REST%20APIs-Integration-16A34A?style=flat-square&logo=fastapi&logoColor=white" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/Laravel%20AI%20SDK-AI%20Integration-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel AI SDK"/>
+  <img src="https://img.shields.io/badge/JWT-Authentication-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+</p>🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,supabase&theme=dark" alt="Database technologies"/>
+</p>📱 Mobile Development
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" alt="Flutter and Dart"/>
+  <img src="https://img.shields.io/badge/Flutter-Learning%20%26%20Project%20Exposure-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter experience"/>
+</p>🤖 AI, Automation & Vibe Coding
+<p>
+  <img src="https://img.shields.io/badge/AI%20Integration-LLM%20APIs-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="AI integration"/>
+  <img src="https://img.shields.io/badge/AI%20Automation-Workflows-2563EB?style=for-the-badge&logo=zapier&logoColor=white" alt="AI automation"/>
+  <img src="https://img.shields.io/badge/Vibe%20Coding-AI%20Assisted-0891B2?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Vibe coding"/>
+  <img src="https://img.shields.io/badge/Laravel%20AI%20SDK-Exploring-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel AI SDK"/>
+</p><p>
+  <img src="https://img.shields.io/badge/Google%20Antigravity-AI%20Development-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity"/>
+  <img src="https://img.shields.io/badge/OpenAI%20Codex-Coding%20Agent-000000?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-Practical%20Work-9333EA?style=flat-square" alt="Prompt engineering"/>
+  <img src="https://img.shields.io/badge/AI%20Video%20Generation-Creative%20Work-DB2777?style=flat-square" alt="AI video generation"/>
+</p>☁️ Cloud, Hosting & DevOps Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,docker,github,git&theme=dark" alt="Cloud and DevOps tools"/>
+  <img src="https://img.shields.io/badge/Hostinger-Hosting-673DE6?style=flat-square&logo=hostinger&logoColor=white" alt="Hostinger"/>
+  <img src="https://img.shields.io/badge/VPS%20%7C%20cPanel-Deployment-334155?style=flat-square" alt="VPS and cPanel"/>
+</p>🛠️ Developer Tools & Design
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,postman,figma,photoshop,illustrator,npm&theme=dark" alt="Developer and design tools"/>
+</p>📢 Digital Marketing & Creative Tools
+<p>
+  <img src="https://img.shields.io/badge/Meta%20Ads-Facebook%20%26%20Instagram-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads"/>
+  <img src="https://img.shields.io/badge/Facebook%20Ads-Campaigns-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Ads"/>
+  <img src="https://img.shields.io/badge/Instagram%20Ads-Social%20Campaigns-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Ads"/>
+  <img src="https://img.shields.io/badge/Video%20Editing-Creative%20Content-7C3AED?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="Video editing"/>
+</p>🧩 Core Expertise
+Area	Technologies & Capabilities
+Frontend	HTML5, CSS3, JavaScript, TypeScript, React, Vue, Next.js, Bootstrap, Tailwind CSS
+Backend	PHP, Laravel, Node.js, Express.js, Python, FastAPI
+APIs & Security	REST APIs, API integration, JWT, authentication, authorization
+Database	MySQL, MongoDB, SQLite, Supabase
+UI & Motion	Responsive UI, GSAP, Framer Motion, Lenis, modern interactions
+AI Development	AI API integration, Laravel AI SDK exploration, automation, prompt engineering
+Mobile	Flutter and Dart — learning and project exposure
+Deployment	Vercel, Hostinger, VPS, cPanel, Cloudflare, cloud hosting
+Marketing & Media	Meta Ads, Facebook Ads, Instagram Ads, video editing, AI video generation
+🌀 UI, Motion & Interactive Experiences
+I enjoy building interfaces that feel polished, responsive, and intuitive — not just functional.
+- Animation: GSAP, Framer Motion
+- Smooth interactions: Lenis Smooth Scroll
+- 3D web experiences: Three.js and React Three Fiber
+- Frontend architecture: React, Vite, reusable components
+- Design approach: Responsive layouts, clean typography, accessible interactions, and performance-conscious motion
+🔄 How I Approach Development
+```mermaid
+flowchart TD
+    A["💡 Idea & Requirements"] --> B["🎨 UI/UX Planning"]
+    B --> C["⚛️ Frontend Development"]
+    C --> D["🔗 REST API Integration"]
+    D --> E["⚙️ Backend Development"]
+    E --> F["🗄️ Database Design"]
+    F --> G["🧪 Testing & Optimization"]
+    G --> H["☁️ Deployment"]
+    H --> I["🚀 Monitor & Improve"]
+```
+🚀 Featured Projects
+Project	Overview	Technologies
+ESKA Fashion Store	Full stack fashion eCommerce platform with admin dashboard, authentication, orders, and product management.	React, Node.js, Express, MongoDB, JWT, Multer
+Travel Booking Platform	Travel booking system with packages, bookings, and an admin panel.	React, Vite, Tailwind CSS, Express, MongoDB
+FxGlide	Forex trading and market analysis platform.	Laravel, PHP, MySQL
+Juan My Records	Dynamic blogging and CMS platform.	Laravel, PHP, MySQL
+SMM Owner	Social media marketing business website.	Laravel, PHP, JavaScript
+📊 GitHub Analytics
+<div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=mr-ahmadusman&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-ahmadusman&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img width="72%" src="https://github-readme-streak-stats.herokuapp.com/?user=mr-ahmadusman&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mr-ahmadusman&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph"/></div>🐍 Contribution Snake
 <div align="center">
-<sub>AI speeds up my work. I still design, review and test what ships.</sub>
-</div>
+  <img src="https://raw.githubusercontent.com/mr-ahmadusman/mr-ahmadusman/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
+</div>To enable the snake animation, configure a GitHub Actions workflow to generate the output branch SVG.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 💻 Tech Stack
-
+🏆 GitHub Achievements
 <div align="center">
-
-**🎨 Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,vite,threejs&theme=dark&perline=10" alt="html, css, js, ts, react, nextjs, tailwind, bootstrap, vite, threejs"/>
-
-**⚙️ Backend**
-
-<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,fastapi&theme=dark&perline=10" alt="laravel, php, nodejs, express, fastapi"/>
-
-**📱 Mobile & Web Apps**
-
-<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark&perline=10" alt="flutter, dart"/>
-
-**🗄️ Database**
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase&theme=dark&perline=10" alt="mongodb, mysql, supabase"/>
-
-**☁️ Cloud & Deployment**
-
-<img src="https://skillicons.dev/icons?i=vercel,cloudflare,nginx&theme=dark&perline=10" alt="vercel, cloudflare, nginx"/>
-
-**🧠 Languages**
-
-<img src="https://skillicons.dev/icons?i=js,ts,php,dart,cpp,java,rust&theme=dark&perline=10" alt="js, ts, php, dart, cpp, java, rust"/>
-
-**🛠️ Tools & Design**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,ps,ai&theme=dark&perline=10" alt="git, github, vscode, figma, postman, ps, ai"/>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 📣 Digital Marketing & Content
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Meta%20Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads"/>
-  <img src="https://img.shields.io/badge/Facebook%20Ads-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Ads"/>
-  <img src="https://img.shields.io/badge/Instagram%20Ads-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Ads"/>
-  <img src="https://img.shields.io/badge/Meta%20Pixel-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Pixel"/>
-  <img src="https://img.shields.io/badge/Video%20Editing-9999FF?style=for-the-badge" alt="Video Editing"/>
-  <img src="https://img.shields.io/badge/AI%20Video%20Generation-FF6F00?style=for-the-badge" alt="AI Video Generation"/>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 🎯 Core Expertise
-
-| 💻 Frontend | ⚙️ Backend | 🗄️ Database | ☁️ Deployment |
-|:--|:--|:--|:--|
-| React.js | Laravel | MongoDB | Vercel |
-| Next.js | Node.js | MySQL | Cloudflare |
-| HTML5 / CSS3 | Express.js | Supabase | GitHub Pages |
-| Tailwind CSS | REST APIs | Mongoose | VPS |
-| Bootstrap | JWT / bcrypt | SQL / NoSQL | Shared Hosting / cPanel |
-| GSAP / Framer Motion | Multer | Database Design | Apache / Nginx |
-
-<details>
-<summary><b>📦 Libraries & Frameworks</b></summary>
-<br/>
-
-| Frontend | Backend | UI / Animation |
-|:--|:--|:--|
-| React Router | Express.js | GSAP |
-| TanStack Router | Laravel | Framer Motion |
-| React Query | FastAPI | Lenis |
-| Vite | Node.js | Three.js |
-| Axios | REST APIs | React Three Fiber |
-
-</details>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-|:--|:--|:--|
-| 🧠 **AI Career Coach & Resume ATS Analyzer** `🚧 In Progress` | AI agents for resume analysis, resume building, interviews, cover letters and skill gaps | React • Vite • Laravel • Laravel AI SDK |
-| 🛍️ **ESKA Fashion Store** | Fashion eCommerce platform with admin dashboard, authentication, orders and product management | React • Node.js • Express • MongoDB • JWT • Multer |
-| ✈️ **Travel Booking Platform** | Travel booking system with packages, bookings and admin panel | React • Vite • Tailwind • Express • MongoDB |
-| 📈 **FxGlide** | Forex trading and market analysis platform | Laravel • PHP • MySQL |
-| 📝 **Juan My Records** | Dynamic blogging and CMS platform | Laravel • PHP • MySQL |
-| 📢 **SMM Owner** | Social media marketing business website | Laravel • PHP • JavaScript |
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 🧠 Development Workflow
-
+  <img src="https://github-profile-trophy.vercel.app/?username=mr-ahmadusman&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="95%" alt="GitHub trophies"/>
+</div>🌱 Currently Exploring
+<p>
+  <img src="https://img.shields.io/badge/AI%20Application%20Development-In%20Progress-7C3AED?style=flat-square" alt="AI application development"/>
+  <img src="https://img.shields.io/badge/Laravel%20AI%20SDK-Exploring-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel AI SDK"/>
+  <img src="https://img.shields.io/badge/Flutter%20%26%20Dart-Learning-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter learning"/>
+  <img src="https://img.shields.io/badge/TypeScript-Improving-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Three.js-Exploring-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
+  <img src="https://img.shields.io/badge/Docker%20%26%20Cloud-Exploring-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker and cloud"/>
+  <img src="https://img.shields.io/badge/System%20Design-Improving-0F766E?style=flat-square" alt="System design"/>
+</p>🤝 Let's Connect & Build Something
+I'm interested in Full Stack Developer, Laravel Developer, and MERN Stack Developer opportunities, along with remote work, freelance projects, and meaningful collaborations.
 <div align="center">
-<img src="./assets/workflow.svg" width="100%" alt="Idea, design, vibe code, build, test, ship"/>
-</div>
+<a href="mailto:mr.ahmadusman2004@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ahmad"/></a>
+<a href="https://www.linkedin.com/in/ahmad-usman-777b45368/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Ahmad"/></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
+<a href="https://www.facebook.com/ahmad.usman.885074"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://www.instagram.com/mr.ahmad.usman/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://x.com/Mr_ahmadusman"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://www.tiktok.com/@Mr.Ahmadusman"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"/></a>
 
-## 🌱 Currently Learning
 
-| 🌱 Learning | 📈 Goal |
-|:--|:--|
-| Next.js | Production-ready apps |
-| TypeScript | Better code quality |
-| Rust | Fast, safe systems code |
-| GSAP / Framer Motion / Lenis | Premium, smooth interactions |
-| Three.js / React Three Fiber | Immersive 3D websites |
-| AI APIs and agents | AI SaaS applications |
-| Docker | Containerization |
-| AWS Basics | Cloud deployment |
-| System Design | Scalable architecture |
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## ✨ What Makes Me Different
-
-| | |
-|:--|:--|
-| ✅ Clean, maintainable code | ✅ Performance optimization |
-| ✅ Full stack delivery | ✅ Pixel-perfect design |
-| ✅ REST API integration | ✅ Mobile-first development |
-| ✅ Authentication & authorization | ✅ Team collaboration |
-| ✅ Admin dashboards | ✅ Git workflow |
-| ✅ eCommerce & booking systems | ✅ Continuous learning |
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="175" src="./profile/stats.svg" alt="GitHub stats"/>
-<img height="175" src="./profile/top-langs.svg" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=mr-ahmadusman&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mr-ahmadusman&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mr-ahmadusman&theme=tokyonight" alt="Profile summary"/>
-
-<img width="100%" src="https://ghchart.rshah.org/409ba5/mr-ahmadusman" alt="Contribution calendar"/>
-
-### 🐍 Contribution Snake
-
-<img width="100%" src="./profile/snake-dark.svg" alt="Snake eating my contributions"/>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 💼 Open To
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Full%20Stack%20Developer-1f6feb?style=for-the-badge" alt="Full Stack Developer"/>
-  <img src="https://img.shields.io/badge/Laravel%20Developer-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel Developer"/>
-  <img src="https://img.shields.io/badge/MERN%20Developer-13AA52?style=for-the-badge&logo=mongodb&logoColor=white" alt="MERN Developer"/>
-  <img src="https://img.shields.io/badge/React%20Developer-20232a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Developer"/>
-  <img src="https://img.shields.io/badge/AI%20Integration-8957e5?style=for-the-badge" alt="AI Integration"/>
-  <img src="https://img.shields.io/badge/Remote-238636?style=for-the-badge" alt="Remote"/>
-  <img src="https://img.shields.io/badge/Freelance-d29922?style=for-the-badge" alt="Freelance"/>
-  <img src="https://img.shields.io/badge/Open%20Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Open Source"/>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,100:bc8cff&height=2" alt=""/>
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="mailto:mr.ahmadusman2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://www.linkedin.com/in/ahmad-usman-777b45368/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="https://github.com/mr-ahmadusman"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.facebook.com/ahmad.usman.885074"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-  <a href="https://www.instagram.com/mr.ahmad.usman/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://x.com/Mr_ahmadusman"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://www.tiktok.com/@Mr.Ahmadusman"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
-</p>
-
-<div align="center">
-
-![Developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### ⭐ "First, solve the problem. Then, write the code."
-
-If you like my projects, consider giving them a ⭐. It motivates me to build more.
-
-**Code. Learn. Build. Repeat. Thanks for visiting ❤️**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:bc8cff&height=110&section=footer" alt=""/>
-
-</div>
+💬 “Build with purpose. Automate with intelligence. Keep learning.”
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=110&section=footer" width="100%" alt="Footer banner"/></div>
