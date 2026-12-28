@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-label="Workflow: idea, design, vibe code, build, test, ship">
+<style>
+.flow{stroke-dasharray:6 8;animation:f 1s linear infinite}
+@keyframes f{to{stroke-dashoffset:-14}}
+.box{animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{0%,20%,100%{stroke:#30363d}8%{stroke:#58a6ff}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="900" height="170" rx="16" fill="#0d1117"/>
+<line class="flow" x1="75" y1="82" x2="825" y2="82" stroke="#bc8cff" stroke-width="2"/>
+<rect class="box" style="animation-delay:0s" x="15" y="28" width="120" height="112" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="75" y="68" text-anchor="middle" font-size="26">💡</text>
+<text x="75" y="103" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Idea</text>
+<text x="75" y="123" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">Requirements</text>
+<rect class="box" style="animation-delay:1s" x="165" y="28" width="120" height="112" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="225" y="68" text-anchor="middle" font-size="26">🎨</text>
+<text x="225" y="103" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Design</text>
+<text x="225" y="123" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">UI / UX</text>
+<rect class="box" style="animation-delay:2s" x="315" y="28" width="120" height="112" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="375" y="68" text-anchor="middle" font-size="26">🤖</text>
+<text x="375" y="103" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Vibe Code</text>
+<text x="375" y="123" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">AI agents</text>
+<rect class="box" style="animation-delay:3s" x="465" y="28" width="120" height="112" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="525" y="68" text-anchor="middle" font-size="26">⚙️</text>
+<text x="525" y="103" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Build</text>
+<text x="525" y="123" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">API + UI</text>
+<rect class="box" style="animation-delay:4s" x="615" y="28" width="120" height="112" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="675" y="68" text-anchor="middle" font-size="26">🧪</text>
+<text x="675" y="103" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Test</text>
+<text x="675" y="123" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">Review + QA</text>
+<rect class="box" style="animation-delay:5s" x="765" y="28" width="120" height="112" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="825" y="68" text-anchor="middle" font-size="26">🚀</text>
+<text x="825" y="103" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Ship</text>
+<text x="825" y="123" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">Deploy</text>
+</svg>

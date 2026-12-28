@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="Ahmad Usman, Full Stack Developer and AI Integration">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset=".5" stop-color="#bc8cff"/><stop offset="1" stop-color="#39d0d8"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#30363d" stroke-width=".6"/></pattern>
+<clipPath id="c0"><rect class="type" style="animation-delay:0.4s" x="470" y="92" width="390" height="28"/></clipPath>
+<clipPath id="c1"><rect class="type" style="animation-delay:1.3s" x="470" y="126" width="390" height="28"/></clipPath>
+<clipPath id="c2"><rect class="type" style="animation-delay:2.2s" x="470" y="160" width="390" height="28"/></clipPath>
+<clipPath id="c3"><rect class="type" style="animation-delay:3.1s" x="470" y="194" width="390" height="28"/></clipPath>
+<clipPath id="c4"><rect class="type" style="animation-delay:4.0s" x="470" y="228" width="390" height="28"/></clipPath>
+<clipPath id="c5"><rect class="type" style="animation-delay:4.9s" x="470" y="262" width="390" height="28"/></clipPath>
+</defs>
+<style>
+.type{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:type .8s steps(36) forwards}
+@keyframes type{to{transform:scaleX(1)}}
+.glow{animation:drift 8s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(120px,40px)}}
+.line{stroke-dasharray:90 350;animation:run 3s linear infinite}
+@keyframes run{to{stroke-dashoffset:-440}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.up{animation:up .9s ease-out both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.type{transform:none}}
+</style>
+<rect width="900" height="340" rx="18" fill="#0d1117"/>
+<rect width="900" height="340" rx="18" fill="url(#grid)" opacity=".55"/>
+<circle class="glow" cx="170" cy="110" r="190" fill="url(#glow)"/>
+<rect x="1" y="1" width="898" height="338" rx="17" fill="none" stroke="#30363d" stroke-width="2"/>
+<g class="up"><text x="40" y="90" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="16" fill="#8b949e">&lt;hello world /&gt;</text>
+<text x="40" y="145" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="url(#g)">Ahmad Usman</text>
+<text x="40" y="184" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#e6edf3">Full Stack Developer</text>
+<text x="40" y="214" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#8b949e">AI Integration · Automation · Laravel · MERN</text>
+<path d="M40 238H360" stroke="#30363d" stroke-width="3" stroke-linecap="round"/>
+<path class="line" d="M40 238H360" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/></g>
+<rect x="450" y="40" width="420" height="260" rx="12" fill="#161b22" stroke="#30363d"/>
+<circle cx="472" cy="62" r="6" fill="#ff5f56"/><circle cx="492" cy="62" r="6" fill="#ffbd2e"/><circle cx="512" cy="62" r="6" fill="#27c93f"/>
+<text x="660" y="67" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="12" fill="#8b949e">ahmad@dev: ~/portfolio</text>
+<path d="M450 82H870" stroke="#30363d"/>
+<text clip-path="url(#c0)" x="470" y="112" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="14" fill="#7ee787" xml:space="preserve">$ whoami</text>
+<text clip-path="url(#c1)" x="470" y="146" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="14" fill="#e6edf3" xml:space="preserve">ahmad_usman  // Full Stack Developer</text>
+<text clip-path="url(#c2)" x="470" y="180" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="14" fill="#7ee787" xml:space="preserve">$ cat stack.txt</text>
+<text clip-path="url(#c3)" x="470" y="214" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="14" fill="#a5d6ff" xml:space="preserve">Laravel · React · Node.js · MongoDB</text>
+<text clip-path="url(#c4)" x="470" y="248" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="14" fill="#7ee787" xml:space="preserve">$ ./ship --with-ai</text>
+<text clip-path="url(#c5)" x="470" y="282" font-family="'JetBrains Mono','Fira Code',Consolas,Menlo,monospace" font-size="14" fill="#d2a8ff" xml:space="preserve">✔ agents ready  ✔ APIs live  ✔ deployed</text>
+<rect class="cur" x="470" y="288" width="9" height="8" fill="#7ee787"/>
+</svg>
